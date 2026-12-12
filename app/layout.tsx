@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteSchema } from "@/components/StructuredData";
 import { positioning, siteName, siteUrl } from "@/lib/site";
-export const metadata: Metadata = {
+export const metadata: Metadata = { icons: { icon: "/brand-32.png", apple: "/brand-180.png" },
   metadataBase: new URL(siteUrl),
   title: { default: siteName, template: "%s | COBWEB Defence Systems" },
   description: positioning,
